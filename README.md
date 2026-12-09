@@ -30,6 +30,10 @@ Built at the HK AI Summit hackathon. It is a working demo: no money moves, and s
 
 Full stage-by-stage table: [docs/PIPELINE.md](docs/PIPELINE.md).
 
+## Recognition
+
+- 2nd place, Startup track (AWS and Microsoft), Hong Kong AI Summit BUILD ACROSS Hackathon 2026 (over 60 teams)
+
 ## Tech stack
 
 Next.js 16, React 19, Tailwind 4, Vercel, Neon Postgres, Vercel Blob, MediaPipe tasks-vision, three.js, GSAP and Lenis, Kimi (Moonshot) vision API.
