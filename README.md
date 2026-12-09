@@ -2,9 +2,11 @@
 
 **The open market for task data.**
 
-Companies post the tasks their AI needs to learn. People record themselves doing them: hands on a phone or laptop camera, or a screen recording of a software task. Every recording is checked, labelled and listed with a training licence. The person who did the work keeps ownership and earns 80% each time it is licensed.
+[Live demo](https://guild-data.vercel.app) | [How it works](#what-it-does) | [Data pipeline](#data-processing-pipeline) | [Run it](#run-it)
 
-Live demo: **https://guild-data.vercel.app**
+![Your hand drives a 3D robot arm that picks up a mug](docs/arm.gif)
+
+Companies post the tasks their AI needs to learn. People record themselves doing them: hands on a phone or laptop camera, or a screen recording of a software task. Every recording is checked, labelled and listed with a training licence. The person who did the work keeps ownership and earns 80% each time it is licensed.
 
 Built at the HK AI Summit hackathon. It is a working demo: no money moves, and sample listings and sample sellers are seeded.
 
