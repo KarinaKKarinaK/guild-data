@@ -8,6 +8,8 @@
 
 Companies post the tasks their AI needs to learn. People record themselves doing them: hands on a phone or laptop camera, or a screen recording of a software task. Every recording is checked, labelled and listed with a training licence. The person who did the work keeps ownership and earns 80% each time it is licensed.
 
+Built with Next.js, MediaPipe hand tracking, three.js and the Kimi vision API.
+
 Built at the HK AI Summit hackathon. It is a working demo: no money moves, and sample listings and sample sellers are seeded.
 
 ![Landing page](docs/desktop-landing.jpg)
