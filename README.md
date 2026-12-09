@@ -4,7 +4,7 @@
 
 [Live demo](https://guild-data.vercel.app) | [How it works](#what-it-does) | [Data pipeline](#data-processing-pipeline) | [Run it](#run-it)
 
-![Your hand drives a 3D robot arm that picks up a mug](docs/arm.gif)
+![A 3D robot arm reaches, grips and carries a glass mug](docs/arm.gif)
 
 Companies post the tasks their AI needs to learn. People record themselves doing them: hands on a phone or laptop camera, or a screen recording of a software task. Every recording is checked, labelled and listed with a training licence. The person who did the work keeps ownership and earns 80% each time it is licensed.
 
@@ -140,7 +140,6 @@ The rates, the split and the labelling fees are our own choices for the demo. No
 The landing page turns these figures into one chart: hours of data that $1,000 buys. Pick a bar and the big number shows how much further the budget goes than the dearest rig.
 
 ![The cost chart: bars grow in, then each is picked in turn](docs/chart.gif)
-
 
 Figures from a web search on 2026-10-04, read from search summaries and not verified at source.
 
