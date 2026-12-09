@@ -22,7 +22,7 @@ Built at the HK AI Summit hackathon. It is a working demo: no money moves, and s
 
 ![One clip travels from request to payout](docs/flow.gif)
 
-- **In the browser:** MediaPipe tracks hands, face and body pose live, and a random "show N fingers" challenge proves the clip is filmed now.
+- **In the browser:** MediaPipe tracks hands, face and body pose live, and a random "show N fingers" challenge means a clip cannot be filmed in advance.
 - **Frame analysis:** six frames are sampled for quality metrics, object labels (EfficientDet-Lite0) and perceptual hashes. Nothing leaves the device until the seller submits.
 - **On the server:** an authenticity and duplicate check, then the Kimi vision model (`kimi-k2.6`) labels the task, lists the steps and checks the clip matches the request.
 - **Score and price:** a 1 to 5 score from technical checks, label completeness and Kimi's content score sets the price from the task's market rate.
