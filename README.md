@@ -264,7 +264,7 @@ lib/
   arm.ts              the 3D arm, mug and workbench, built from primitives
   server.ts           database, sessions, market query, evidence log
 scripts/              init-db.mjs, seed-wong.mjs, verify-seller.mjs
-docs/                 README screenshots and animations
+docs/                 README screenshots, animations and the social preview image
 ```
 
 ## Known limits
